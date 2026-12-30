@@ -1,6 +1,7 @@
 // Textos e contatos aprovados para o portfólio. Atualize somente com informações confirmadas.
 const SITE = {
   instagram: "_gabriellamarques",
+  whatsapp: "5513997190391",
   servicos: [
     ["01", "Cortes", "Do curto ao longo, respeitando o formato, a textura e a rotina de cada pessoa."],
     ["02", "Coloração", "Iluminados, loiros e tons que valorizam o cabelo."],
