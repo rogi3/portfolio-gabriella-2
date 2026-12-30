@@ -42,7 +42,8 @@ SITE.videos.forEach(([arquivo, legenda]) => {
 });
 
 const instagram = `https://instagram.com/${SITE.instagram}`;
+const whatsapp = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent("Olá, Gabriella! Encontrei seu portfólio e gostaria de mais informações.")}`;
 $("#insta").href = instagram;
 $("#insta").textContent = `@${SITE.instagram}`;
-$("#contato-link").href = instagram;
+$("#contato-link").href = whatsapp;
 $("#ano").textContent = new Date().getFullYear();
